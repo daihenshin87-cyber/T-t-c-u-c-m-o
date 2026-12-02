@@ -1,0 +1,6 @@
+{
+  "name": "Vấn Đạo Trường Sinh",
+  "description": "Game tu tiên RPG 2D góc nhìn từ trên xuống bằng HTML5 Canvas, hỗ trợ điện thoại và PC.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
